@@ -10,3 +10,5 @@ Alpha [Akira]
 * SEGA Saturn Bare-Bones, Game and Library project wizards
 * VRAM viewer
 * Online documentation
+* Automated building of ISO files
+* SEGA Saturn IP editing embedded in project settings
