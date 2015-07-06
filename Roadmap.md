@@ -12,3 +12,4 @@ Alpha [Akira]
 * Online documentation
 * Automated building of ISO files
 * SEGA Saturn IP editing embedded in project settings
+* Deploy to Saturn via Saturn USB Cartridge
